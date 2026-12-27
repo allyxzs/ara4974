@@ -1,0 +1,10 @@
+name: ara4974
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Toy Design Curator — toy design curator with annotated selection, criteria, personal rankings and local recommendations (ARA 4974, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4974:
+    main: src/main.cr
